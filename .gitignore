@@ -1,0 +1,59 @@
+# --- Vendor SDKs and images (licensed; do NOT commit) ---
+vxworks*/
+VxWorks*/
+wrsdk*/
+*.vxe
+*.vxworks
+vxWorks
+uVxWorks
+*.vsb
+*.vip
+*.wrsdk
+*.tar.bz2
+*.iso
+
+# --- Yocto / build output ---
+build/
+tmp/
+downloads/
+sstate-cache/
+cache/
+poky/
+meta-*/
+!week2-boot-chain/yocto/meta-*/
+
+# --- Zephyr ---
+.west/
+zephyr/
+modules/
+bootloader/
+build*/
+
+# --- Images, logs, binaries ---
+*.img
+*.wic
+*.wic.*
+*.bin
+*.elf
+*.o
+*.a
+*.so
+*.rpm
+*.swu
+*.raucb
+*.log
+!notes/**/*.log
+
+# --- Secrets / signing keys ---
+*.key
+*.pem
+*.p12
+.env
+secrets/
+
+# --- Editor / OS ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+__pycache__/
